@@ -420,7 +420,7 @@ export default function Home() {
 <section className="max-w-6xl mx-auto px-6 pt-12">
   <div className="relative w-full h-[650px] rounded-2xl overflow-hidden shadow-xl">
     <video
-      src="/videos/hero.mp4"
+      src="/videos/Hero.mp4"
       autoPlay
       muted
       loop
